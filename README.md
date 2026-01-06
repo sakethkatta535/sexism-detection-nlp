@@ -81,31 +81,23 @@ All models used `class_weight='balanced'` to handle 70-30 class imbalance.
 **Configuration:** Character-level TF-IDF + Random Forest (default hyperparameters)
 
 **Performance Metrics:**
-Overall:
 
-Weighted F1-Score: 0.8061
+**Overall:**
+- Weighted F1-Score: 0.8061
+- Weighted Precision: 0.8145
+- Weighted Recall: 0.8204
+- Test Accuracy: 82.04%
 
-Weighted Precision: 0.8145
+**Sexist Class (minority):**
+- Precision: 0.771
+- Recall: 0.488
+- F1-Score: 0.598
 
-Weighted Recall: 0.8204
+**Non-Sexist Class (majority):**
+- Precision: 0.831
+- Recall: 0.946
+- F1-Score: 0.884
 
-Test Accuracy: 82.04%
-
-Sexist Class (minority):
-
-Precision: 0.771
-
-Recall: 0.488
-
-F1-Score: 0.598
-
-Non-Sexist Class (majority):
-
-Precision: 0.831
-
-Recall: 0.946
-
-F1-Score: 0.884
 
 ### Complete Results Table
 
@@ -171,22 +163,27 @@ sexism-detection-nlp/
 ## How to Run
 
 ### Prerequisites
+
+```bash
 Python 3.8+
 pandas
 numpy
 scikit-learn
 jupyter
+```
 
 
 ### Installation
+
+```bash
 pip install pandas numpy scikit-learn jupyter
+```
 
-
-### Execution
-Launch Jupyter Notebook
+## Execution
+### Launch Jupyter Notebook:
 jupyter notebook final_project.ipynb
 
-Run all cells sequentially
+Run all cells sequentially.
 Training takes ~5-10 minutes on standard laptop
 
 
