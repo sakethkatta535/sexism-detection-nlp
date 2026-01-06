@@ -1,0 +1,36 @@
+# Python compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# Data files (don't upload dataset due to size/sensitivity)
+*.csv
+edos_labelled_data.csv
+
+# Model files
+*.pkl
+*.joblib
+*.h5
+
+# Results
+final_project_results.csv
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
